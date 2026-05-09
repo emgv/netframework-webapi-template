@@ -1,0 +1,38 @@
+## --- Visual Studio ---
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## --- NuGet ---
+## Standard .NET Framework projects store packages in a folder named 'packages'
+## at the solution root. We ignore the content but keep the folder.
+packages/*
+!packages/repositories.config
+
+## --- IIS Express ---
+## Ignore local IIS configuration and logs
+.vs/
+_Chutzpah/
+ipch/
+*.aps
+*.intermediate.manifest
+
+## --- Logs ---
+## Specifically ignore your App_Data logs so you don't commit 100MB files
+App_Data/logs/
+*.log
+
+## --- OS specific ---
+.DS_Store
+Thumbs.db
